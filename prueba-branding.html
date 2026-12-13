@@ -1058,11 +1058,11 @@ footer{background:#0b0b0b !important;}
     <div class="eps-next eps-next-wide fia" aria-label="Próximo episodio">
       <div class="eps-next-img"><img src="images/ep14-fran.jpg?v=2" alt="Francisco Fillat, Digital Health &amp; Omnichannel Leader, invitado del Ep. 14 de +Que Píldoras" loading="lazy"></div>
       <div class="eps-next-body">
-        <span class="eps-next-badge">Nuevo episodio · miércoles 16 de diciembre</span>
+        <span class="eps-next-badge" id="nextBadge">Nuevo episodio · miércoles 16 de diciembre</span>
         <h3 class="eps-next-title">¿Por qué no ves anuncios de medicamentos en Instagram?</h3>
         <p class="eps-next-sub">Hablamos con <strong>Fran Fillat</strong>, que lidera la salud digital y la omnicanalidad de una farmacéutica desde Riad, sobre qué hace de verdad el marketing digital en pharma: regulación, omnicanalidad, IA generativa y cómo entrar en digital en el sector.</p>
         <div style="display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:14px;">
-        <a href="/episodios/prueba-ep-14.html" style="color:var(--accent);font-weight:600;font-size:14px;text-decoration:none;">Ver la ficha del episodio →</a>
+        <a href="/episodios/prueba-ep-14.html" style="color:var(--accent);font-weight:600;font-size:14px;text-decoration:none;" id="nextLink">Ver la ficha del episodio →</a>
         </div>
       </div>
     </div>
@@ -1514,4 +1514,7 @@ document.addEventListener('click',function(e){
   if(ev) gtag('event',ev,{link_url:h,link_text:(a.textContent||'').trim().slice(0,80)});
 },true);
 </script>
+<script>/* Ep.14: desde el 16-dic-2026 (hora de Madrid) el banner pasa a "ya disponible" */
+(function(){if(Date.now()<Date.parse('2026-12-15T23:00:00Z'))return;var b=document.getElementById('nextBadge'),l=document.getElementById('nextLink'),w=b&&b.closest('.eps-next');
+if(b)b.textContent='Nuevo episodio ya disponible';if(l)l.textContent='Ver el episodio →';if(w)w.setAttribute('aria-label','Nuevo episodio');})();</script>
 </body>
