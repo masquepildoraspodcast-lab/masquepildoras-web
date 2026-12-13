@@ -40,7 +40,7 @@
 *{margin:0;padding:0;box-sizing:border-box;}
 html{scroll-behavior:smooth;scroll-padding-top:118px;}
 body{font-family:'Poppins',sans-serif;background:var(--white);color:var(--text);overflow-x:hidden;padding-top:44px;}
-nav{position:fixed;top:44px;left:0;right:0;z-index:100;padding:16px 56px;display:flex;align-items:center;justify-content:space-between;background:rgba(200,222,255,0.95);backdrop-filter:blur(20px);border-bottom:1px solid rgba(0,0,0,0.24);transition:box-shadow .3s;}
+nav{position:fixed;top:44px;left:0;right:0;z-index:100;padding:16px 56px;display:flex;align-items:center;justify-content:space-between;background:rgba(18,18,18,0.95);backdrop-filter:blur(20px);border-bottom:1px solid rgba(0,0,0,0.24);transition:box-shadow .3s;}
 #mqp-partnerbar{position:fixed;top:0;left:0;right:0;height:44px;z-index:101;background:linear-gradient(90deg,var(--navy),var(--blue));overflow:hidden;border-bottom:1px solid rgba(255,255,255,0.12);}
 #mqp-partnerbar .mqp-track{position:relative;height:100%;}
 #mqp-partnerbar .mqp-slide{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;color:#fff;font-size:13.5px;font-weight:500;padding:0 16px;opacity:0;visibility:hidden;transform:translateY(6px);transition:opacity .5s ease,transform .5s ease;}
@@ -197,7 +197,7 @@ section{padding:88px 56px;}
 .ait h4{font-size:14px;font-weight:700;color:var(--navy);margin-bottom:2px;}
 .ait p{font-size:13px;color:var(--muted);line-height:1.5;}
 .ctac{background:linear-gradient(135deg,var(--navy) 0%,var(--blue) 100%);border-radius:20px;padding:44px 40px;color:#fff;position:relative;overflow:hidden;}
-.ctac::before{content:'';position:absolute;top:-50px;right:-50px;width:220px;height:220px;border-radius:50%;background:rgba(200,222,255,0.08);}
+.ctac::before{content:'';position:absolute;top:-50px;right:-50px;width:220px;height:220px;border-radius:50%;background:rgba(18,18,18,0.08);}
 .ctal{font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--gold);margin-bottom:12px;}
 .ctah{font-family:'Poppins',sans-serif;font-size:26px;font-weight:900;color:#fff;margin-bottom:14px;line-height:1.15;position:relative;z-index:1;}
 .ctap{font-size:14px;color:rgba(255,255,255,.6);line-height:1.7;margin-bottom:24px;position:relative;z-index:1;}
@@ -228,7 +228,7 @@ footer{background:var(--navy);padding:52px 56px 28px;}
 @media(max-width:960px){
   nav{padding:14px 20px;}
   .navtog{display:block;}
-  .nls{position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:rgba(200,222,255,0.98);backdrop-filter:blur(20px);border-bottom:1px solid rgba(0,0,0,0.24);box-shadow:0 12px 28px rgba(0,0,0,0.36);padding:8px 20px 16px;display:none;}
+  .nls{position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:rgba(18,18,18,0.98);backdrop-filter:blur(20px);border-bottom:1px solid rgba(0,0,0,0.24);box-shadow:0 12px 28px rgba(0,0,0,0.36);padding:8px 20px 16px;display:none;}
   nav.open .nls{display:flex;}
   .nls li{width:100%;border-top:1px solid rgba(0,0,0,0.21000000000000002);}
   .nls li:first-child{border-top:0;}
@@ -291,9 +291,9 @@ footer{background:var(--navy);padding:52px 56px 28px;}
 .epcard-guest{font-size:13px;font-weight:600;color:var(--accent);margin-top:auto;}
 .epcard-title a{color:inherit;text-decoration:none;}
 .epcard-cover::after{content:"";position:absolute;inset:0;z-index:1;}
-.epcard-li{position:relative;z-index:2;display:inline-flex;align-items:center;gap:6px;width:fit-content;margin-top:2px;font-size:12px;font-weight:700;color:#0A66C2;text-decoration:none;}
+.epcard-li{position:relative;z-index:2;display:inline-flex;align-items:center;gap:6px;width:fit-content;margin-top:2px;font-size:12px;font-weight:700;color:#f0c330;text-decoration:none;}
 .epcard-li:hover{text-decoration:underline;}
-.epcard-li-ic{display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;background:#0A66C2;color:#fff;border-radius:3px;font-size:9px;font-weight:800;line-height:1;}
+.epcard-li-ic{display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;background:#f0c330;color:#fff;border-radius:3px;font-size:9px;font-weight:800;line-height:1;}
 /* móvil/tablet: la rejilla pasa a carrusel horizontal deslizable (menos scroll vertical) */
 @media(max-width:768px){
   .eps-grid{display:flex;grid-template-columns:none;overflow-x:auto;gap:14px;margin-top:6px;padding-bottom:16px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;}
@@ -968,6 +968,16 @@ footer{background:#0b0b0b !important;}
   if(mqpInterno)gtag('set',{traffic_type:'internal'});
   gtag('config', 'G-LZ5ZWD5HXR', mqpInterno?{traffic_type:'internal'}:{});
 </script>
+<style>/* ===== PRUEBA BRANDING 2026 · pasada final ===== */
+@media(max-width:960px){.nls{background:rgba(18,18,18,.98) !important;border-bottom:1px solid rgba(240,195,48,.28) !important;}
+.nls li{border-top-color:rgba(255,255,255,.08) !important;}.nls a{color:#f6f2e9 !important;}.nls a:hover{color:#f0c330 !important;}.nls a.nc,.nls .nc{color:#121212 !important;}}
+.nls a:hover{color:#f0c330 !important;}
+#navtog{color:#f6f2e9 !important;background:transparent !important;border-color:rgba(255,255,255,.25) !important;}
+.epcard-li{color:#f0c330 !important;}.epcard-li-ic{background:#f0c330 !important;color:#121212 !important;}
+a.ci-link,a.mst-card{color:inherit;}
+.pildora.is-video .pv{background:#1d1d1d !important;}
+a{-webkit-tap-highlight-color:rgba(240,195,48,.2);}
+</style>
 </head>
 <body>
 
@@ -1258,7 +1268,7 @@ footer{background:#0b0b0b !important;}
       <a href="https://podcasts.apple.com/es/podcast/qué-hay-detrás-de-la-industria-farmacéutica/id1896304179?i=1000766256875" target="_blank" class="pla"><span class="pd" style="background:#FC3C44"></span>Apple Podcasts</a>
       <a href="https://youtu.be/V1co36PD74M?si=7WQVm74gNCzsyh59" target="_blank" class="pla"><span class="pd" style="background:#FF0000"></span>YouTube</a>
       <a href="https://music.amazon.es/podcasts/8fd00b9b-ca6e-4a9b-9253-392a1a0e4b40/episodes/a1e34944-2b6b-4361-a45f-41116a3c8ab8/que-p%C3%ADldoras-podcast-%C2%BFqu%C3%A9-hay-detr%C3%A1s-de-la-industria-farmac%C3%A9utica" target="_blank" class="pla"><span class="pd" style="background:#FF9900"></span>Amazon Music</a>
-      <a href="https://www.linkedin.com/company/masquepildoraspodcast/" target="_blank" class="pla"><span class="pd" style="background:#0077B5"></span>LinkedIn</a>
+      <a href="https://www.linkedin.com/company/masquepildoraspodcast/" target="_blank" class="pla"><span class="pd" style="background:#f0c330"></span>LinkedIn</a>
       <a href="https://www.instagram.com/masquepildoraspodcast/" target="_blank" class="pla"><span class="pd" style="background:#E4405F"></span>Instagram</a>
       <a href="https://www.tiktok.com/@masquepildoraspodcast?_r=1&_t=ZN-96Zl5hpcyFa" target="_blank" class="pla"><span class="pd" style="background:#000"></span>TikTok</a>
     </div>
