@@ -5,8 +5,8 @@
   "start_url": "https://masquepildoraspodcast.com",
   "scope": "/",
   "display": "standalone",
-  "theme_color": "#0d1f4e",
-  "background_color": "#ffffff",
+  "theme_color": "#121212",
+  "background_color": "#121212",
   "orientation": "portrait-primary",
   "icons": [
     {
