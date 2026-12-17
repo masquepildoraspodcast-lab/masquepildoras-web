@@ -66,6 +66,17 @@
       "name": "+Que Píldoras"
     },
     "duration": "PT44M57S"
+  },
+  "subjectOf": {
+    "@type": "Article",
+    "headline": "'Bueno no es suficiente': el marketing digital en pharma, contado por Francisco Javier Fillat, desde Arabia Saudí",
+    "url": "https://www.pmfarma.com/app/articulos/4748-bueno-no-es-suficiente-el-marketing-digital-en-pharma-contado-por-francisco-javier-fillat-digital-health-marketing-senior-manager-desde-arabia-saudi",
+    "inLanguage": "es",
+    "publisher": {
+      "@type": "Organization",
+      "name": "pmfarma",
+      "url": "https://www.pmfarma.com"
+    }
   }
 }
 </script>
@@ -221,7 +232,15 @@ footer a{color:var(--accent);text-decoration:none;}
 .guide-cta{background:linear-gradient(135deg,#202020,#151515) !important;border-color:rgba(240,195,48,.25) !important;}
 .guide-cta h3{font-style:italic;font-weight:800;text-transform:uppercase;letter-spacing:-.3px;}
 .guide-cta a{background:#f0c330 !important;color:#121212 !important;}
-  </style>
+  .press-card{display:flex;gap:18px;align-items:center;padding:18px 20px;border:1px solid rgba(240,195,48,.28);border-radius:14px;background:#1d1d1d;text-decoration:none;color:#f6f2e9;transition:border-color .2s,transform .2s;margin-top:6px;}
+.press-card:hover{border-color:#f0c330;transform:translateY(-2px);}
+.press-card .pc-logo{flex:0 0 auto;background:#fff;border-radius:10px;padding:10px 12px;line-height:0;}
+.press-card .pc-logo img{width:92px;height:auto;display:block;}
+.press-card .pc-k{display:block;font-size:13px;font-weight:700;letter-spacing:.02em;color:#f0c330;margin-bottom:4px;}
+.press-card .pc-t{display:block;font-weight:700;font-size:16px;line-height:1.35;}
+.press-card .pc-a{display:block;margin-top:6px;font-size:13.5px;color:#b4ad9f;}
+@media(max-width:600px){.press-card{flex-direction:column;align-items:flex-start;}}
+</style>
 <style>/* ===== BRANDING 2026 · pasada final ===== */
 @media(max-width:960px){.nls{background:rgba(18,18,18,.98) !important;border-bottom:1px solid rgba(240,195,48,.28) !important;}
 .nls li{border-top-color:rgba(255,255,255,.08) !important;}.nls a{color:#f6f2e9 !important;}.nls a:hover{color:#f0c330 !important;}.nls a.nc,.nls .nc{color:#121212 !important;}}
@@ -276,6 +295,7 @@ a{-webkit-tap-highlight-color:rgba(240,195,48,.2);}
     <a href="#momentos">Momentos clave</a>
     <a href="#descubre">Qué descubrirás</a>
     <a href="#invitado">Invitado</a>
+    <a href="#en-medios">En los medios</a>
     <a href="#faq">Preguntas</a>
     <a href="#mas-episodios">Más episodios</a>
   </div>
@@ -346,6 +366,11 @@ a{-webkit-tap-highlight-color:rgba(240,195,48,.2);}
     <div class="platforms" style="margin-top:14px">
       <a class="pbtn" href="https://www.linkedin.com/in/franciscofillat/" target="_blank" rel="noopener"><span class="dot" style="background:#f0c330"></span>Francisco Fillat en LinkedIn</a>
     </div>
+  </div>
+
+  <h2 class="section-h" id="en-medios">En los medios</h2>
+  <div class="prose"><p>pmfarma, medio colaborador de +Que Píldoras, ha publicado un artículo con lo mejor de esta conversación sobre marketing digital en la industria farmacéutica.</p>
+    <a class="press-card" href="https://www.pmfarma.com/app/articulos/4748-bueno-no-es-suficiente-el-marketing-digital-en-pharma-contado-por-francisco-javier-fillat-digital-health-marketing-senior-manager-desde-arabia-saudi" target="_blank" rel="noopener" onclick="if(typeof gtag==='function'){gtag('event','media_partner_click',{partner:'pm_farma',placement:'episode_14_article'});}"><span class="pc-logo"><img src="/images/pmfarma-logo.svg" alt="pmfarma" width="92" height="24" loading="lazy"></span><span><span class="pc-k">Artículo en pmfarma</span><span class="pc-t">&#8216;Bueno no es suficiente&#8217;: el marketing digital en pharma, contado por Francisco Javier Fillat, desde Arabia Saudí</span><span class="pc-a">Resumen del episodio con Fran Fillat · Leer en pmfarma.com&#8201;&#8599;</span></span></a>
   </div>
 
   <h2 class="section-h" id="faq">Preguntas frecuentes</h2>

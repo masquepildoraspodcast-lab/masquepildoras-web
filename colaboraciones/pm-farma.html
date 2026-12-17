@@ -128,6 +128,14 @@ footer{background:#0b0b0b;}
 .card h1{font-size:26px;}
 /* Privacidad */
 .todo{background:rgba(240,195,48,.10) !important;border-color:rgba(240,195,48,.35) !important;color:#e7e1d4 !important;}
+.press-card{display:flex;gap:18px;align-items:center;padding:18px 20px;border:1px solid rgba(240,195,48,.28);border-radius:14px;background:#1d1d1d;text-decoration:none;color:#f6f2e9;transition:border-color .2s,transform .2s;margin-top:6px;}
+.press-card:hover{border-color:#f0c330;transform:translateY(-2px);}
+.press-card .pc-logo{flex:0 0 auto;background:#fff;border-radius:10px;padding:10px 12px;line-height:0;}
+.press-card .pc-logo img{width:92px;height:auto;display:block;}
+.press-card .pc-k{display:block;font-size:13px;font-weight:700;letter-spacing:.02em;color:#f0c330;margin-bottom:4px;}
+.press-card .pc-t{display:block;font-weight:700;font-size:16px;line-height:1.35;}
+.press-card .pc-a{display:block;margin-top:6px;font-size:13.5px;color:#b4ad9f;}
+@media(max-width:600px){.press-card{flex-direction:column;align-items:flex-start;}}
 </style>
 <style>/* ===== BRANDING 2026 · pasada final ===== */
 @media(max-width:960px){.nls{background:rgba(18,18,18,.98) !important;border-bottom:1px solid rgba(240,195,48,.28) !important;}
@@ -189,6 +197,11 @@ a{-webkit-tap-highlight-color:rgba(240,195,48,.2);}
   <h2 class="section-h">Qué esperamos de esta sinergia</h2>
   <div class="prose">
     <p>Queremos llegar a más profesionales del sector —y a quienes quieren entrar en él—, multiplicar el alcance de cada episodio y seguir ampliando la conversación sobre la industria farmacéutica. En definitiva, que nuestro altavoz llegue a muchísima más gente y que el sector gane un espacio más donde reconocerse.</p>
+  </div>
+
+  <h2 class="section-h">Artículos publicados en <span style="text-transform:none">pmfarma</span></h2>
+  <div class="prose"><p>Cada nuevo episodio de +Que Píldoras tiene su artículo en pmfarma, con las ideas clave de la conversación.</p>
+    <a class="press-card" href="https://www.pmfarma.com/app/articulos/4748-bueno-no-es-suficiente-el-marketing-digital-en-pharma-contado-por-francisco-javier-fillat-digital-health-marketing-senior-manager-desde-arabia-saudi" target="_blank" rel="noopener" onclick="if(typeof gtag==='function'){gtag('event','media_partner_click',{partner:'pm_farma',placement:'colaboracion_articulo'});}"><span class="pc-logo"><img src="/images/pmfarma-logo.svg" alt="pmfarma" width="92" height="24" loading="lazy"></span><span><span class="pc-k">Artículo en pmfarma</span><span class="pc-t">&#8216;Bueno no es suficiente&#8217;: el marketing digital en pharma, contado por Francisco Javier Fillat, desde Arabia Saudí</span><span class="pc-a">Resumen del episodio con Fran Fillat · Leer en pmfarma.com&#8201;&#8599;</span></span></a>
   </div>
 
   <h2 class="section-h">Lo que decimos</h2>
